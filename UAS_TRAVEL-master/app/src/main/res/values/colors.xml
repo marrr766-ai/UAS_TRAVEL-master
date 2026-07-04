@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- RailnStay Blue Theme -->
+    <color name="navy_blue">#1A3B70</color>
+    <color name="blue_primary">#2A5298</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="blue_accent">#4FC3F7</color>
+
+    <!-- Replacing old soft colors with new blue tones to maintain compatibility -->
+    <color name="soft_pink">#E3F2FD</color> <!-- Now Light Blue -->
+    <color name="soft_purple">#BBDEFB</color> <!-- Now Medium Blue -->
+    <color name="soft_pink_dark">#2A5298</color> <!-- Now Primary Blue -->
+    <color name="soft_purple_dark">#1A3B70</color> <!-- Now Navy Blue -->
+
+    <color name="text_gray">#757575</color>
+    <color name="text_navy">#1A3B70</color>
+</resources>

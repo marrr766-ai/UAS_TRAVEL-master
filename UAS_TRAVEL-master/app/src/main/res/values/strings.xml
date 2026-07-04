@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">RailnStay</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="hint_nama">Masukkan Nama</string>
+    <string name="hint_email">Masukkan Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="btn_register">REGISTER</string>
+    <string name="no_account">Tidak memiliki akun? </string>
+    <string name="register_now">Daftar Sekarang</string>
+    <string name="have_account">Sudah memiliki akun? </string>
+    <string name="login_now">Login Sekarang</string>
+    <string name="copyright">© RailnStay by Kelompok 4</string>
+
+    <!-- Menu Navigation -->
+    <string name="menu_home">Beranda</string>
+    <string name="menu_notifications">Notifikasi</string>
+    <string name="menu_history">Riwayat</string>
+    <string name="menu_profile">Profil</string>
+
+    <!-- Menu Dashboard -->
+    <string name="menu_booking_kereta">BOOKING KERETA</string>
+    <string name="menu_booking_hotel">BOOKING HOTEL</string>
+    <string name="btn_sign_out">SIGN OUT</string>
+
+    <!-- Profile Screen -->
+    <string name="title_identitas_penyewa">Identitas Penyewa</string>
+    <string name="subtitle_daftar_penyewa">Daftar Penyewa</string>
+    <string name="label_nama">Nama :</string>
+    <string name="label_email">Email :</string>
+    <string name="dummy_nama">Raul</string>
+    <string name="dummy_email">raul@gmail.com</string>
+    <string name="desc_back">Back</string>
+
+    <!-- Booking Form -->
+    <string name="title_form_booking">Form Booking</string>
+    <string name="section_tujuan">TUJUAN PERJALANAN</string>
+    <string name="label_asal">Asal</string>
+    <string name="label_tujuan">Tujuan</string>
+    <string name="section_waktu">WAKTU PERJALANAN</string>
+    <string name="hint_tanggal">Tanggal Berangkat</string>
+    <string name="section_jumlah">JUMLAH</string>
+    <string name="label_dewasa">Dewasa</string>
+    <string name="label_anak">Anak-anak</string>
+    <string name="btn_booking_now">BOOKING SEKARANG</string>
+
+    <!-- History Screen -->
+    <string name="title_riwayat_booking">Riwayat Booking</string>
+    <string name="dummy_history_id">ID : 2</string>
+    <string name="dummy_history_date">13 Februari 2020</string>
+    <string name="dummy_history_content">Berhasil melakukan booking untuk melakukan perjalanan dari Jakarta menuju Purwokerto pada tanggal 13 Februari 2020. Jumlah pembelian tiket dewasa sejumlah 3 dan tiket anak-anak sejumlah 2.</string>
+    <string name="label_total">Total :</string>
+    <string name="dummy_history_total">Rp. 690000</string>
+    <string name="btn_reschedule">RESCHEDULE</string>
+
+    <!-- Hotel Booking -->
+    <string name="title_booking_hotel">Booking Hotel</string>
+    <string name="section_hotel_info">INFORMASI HOTEL</string>
+    <string name="label_nama_hotel">Nama Hotel</string>
+    <string name="label_tipe_kamar">Tipe Kamar</string>
+    <string name="section_durasi">DURASI MENGINAP</string>
+    <string name="label_check_in">Check-in</string>
+    <string name="label_malam">Jumlah Malam</string>
+    <string name="btn_book_hotel">PESAN HOTEL SEKARANG</string>
+
+    <!-- Notifications -->
+    <string name="title_notifications">Notifikasi</string>
+    <string name="notif_1_title">Booking Berhasil!</string>
+    <string name="notif_1_desc">Tiket kereta Anda ke Purwokerto telah terbit. Silakan cek detail perjalanan Anda.</string>
+    <string name="notif_2_title">Pengingat Perjalanan</string>
+    <string name="notif_2_desc">Siap-siap! Kereta Anda akan berangkat dalam 3 jam lagi. Pastikan Anda sudah di stasiun.</string>
+    <string name="notif_3_title">Pembaruan Sistem</string>
+    <string name="notif_3_desc">Layanan kami kini mencakup rute baru Jakarta - Surabaya. Nikmati perjalanan Anda bersama RailnStay!</string>
+
+    <string name="title_detail_notif">Detail Notifikasi</string>
+</resources>
